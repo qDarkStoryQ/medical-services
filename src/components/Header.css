@@ -1,0 +1,49 @@
+.Header {
+    width: 100%;
+    min-height: 70px;
+    padding: 12px 5%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e7edf5;
+    display: grid;
+    grid-template-columns: minmax(0, 160px) minmax(0, 1fr) minmax(0, 160px);
+    grid-template-areas: "home title cart";
+    align-items: center;
+    gap: 12px;
+}
+
+.Header-title {
+    grid-area: title;
+    color: #18324b;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.Header button {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px;
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #3978bd;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Header button:first-child { grid-area: home; }
+.Header button:last-child { grid-area: cart; }
+
+.Header button:hover {
+    background-color: #286eae;
+}
+
+@media (max-width: 700px) {
+    .Header {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: "title title" "home cart";
+        padding: 14px 16px;
+    }
+
+    .Header-title { font-size: 19px; }
+    .Header button { font-size: 15px; }
+}

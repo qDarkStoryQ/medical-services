@@ -1,0 +1,160 @@
+.Doctors {
+    width: 100%;
+    padding: 48px 20px 64px;
+    background: #f5f8fc;
+}
+
+.Doctors-heading {
+    max-width: 760px;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.Doctors-eyebrow {
+    margin-bottom: 10px;
+    color: #3978bd;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.Doctors-heading h1 {
+    color: #18324b;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.Doctors-subtitle {
+    margin-top: 12px;
+    color: #718096;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.Doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.Doctor-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 420px;
+    padding: 24px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e7edf5;
+    border-radius: 12px;
+}
+
+
+.Doctor-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 20px;
+    flex: 0 0 82px;
+    border-radius: 50%;
+    color: #244766;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.Doctor-avatar--lavender { background: #e9e8ff; }
+.Doctor-avatar--blue { background: #dceeff; }
+.Doctor-avatar--peach { background: #ffeadf; }
+.Doctor-avatar--mint { background: #ddf4eb; }
+
+.Doctor-info {
+    flex: 1;
+    text-align: center;
+}
+
+.Doctor-specialty {
+    margin-bottom: 7px;
+    color: #3978bd;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.Doctor-info h2 {
+    color: #18324b;
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.Doctor-experience {
+    margin-top: 9px;
+    color: #8291a3;
+    font-size: 13px;
+}
+
+.Doctor-description {
+    margin-top: 16px;
+    color: #637488;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.Doctor-card-bottom {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #edf1f6;
+}
+
+.Doctor-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.Doctor-price span {
+    color: #718096;
+    font-size: 12px;
+}
+
+.Doctor-price strong {
+    color: #18324b;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.Doctor-add-button {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    color: #ffffff;
+    background: #3978bd;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 180ms ease;
+}
+
+.Doctor-add-button:hover { background: #286eae; }
+.Doctor-add-button:focus-visible { outline: 3px solid #a8d2fa; outline-offset: 3px; }
+
+@media (max-width: 600px) {
+    .Doctors { padding: 34px 16px 44px; }
+    .Doctor-card { min-height: 0; }
+}
+
+/* Адаптация карточек под ширину экрана */
+@media (max-width: 1099px) {
+    .Doctors-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+    .Doctors { padding: 32px 16px 44px; }
+    .Doctors h1 { font-size: 25px; overflow-wrap: anywhere; }
+    .Doctors-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .Doctor-card { padding: 20px; min-height: 0; }
+}
