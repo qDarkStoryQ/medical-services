@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/medical-services/static/css/main.07e0d1a5.css",
+    "main.js": "/medical-services/static/js/main.494c40b2.js",
+    "index.html": "/medical-services/index.html",
+    "main.07e0d1a5.css.map": "/medical-services/static/css/main.07e0d1a5.css.map",
+    "main.494c40b2.js.map": "/medical-services/static/js/main.494c40b2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.07e0d1a5.css",
+    "static/js/main.494c40b2.js"
+  ]
+}
